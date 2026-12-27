@@ -2,7 +2,7 @@
 <a href="https://hossam9k.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Hossam Atef. Android, iOS, and the code they share. Eleven years of carpooling, education, ride booking, trucking, card payment, fintech, tourism, investment and loyalty apps.">
+    <img src="assets/banner-light.svg" width="100%" alt="Hossam Atef, senior mobile engineer. Android, iOS, and the code they share. Eleven years of carpooling, education, ride booking, trucking, card payment, fintech, tourism, investment and loyalty apps.">
   </picture>
 </a>
 </p>
@@ -11,27 +11,25 @@ I'm a senior mobile engineer in Cairo, with 11 years of mobile apps behind me. I
 
 **[See my website](https://hossam9k.github.io)** · [Download CV](https://hossam9k.github.io/assets/Hossam_Atef_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/hossam9k/) · [Email me](mailto:hossam9k@gmail.com)
 
-## Apps I've worked on
+## Selected work
 
-| App | What it is | Installs |
+| App | What I did | Installs |
 |---|---|---|
-| [Klivvr](https://play.google.com/store/apps/details?id=com.klivvr.consumer) | Fintech, licensed by the Central Bank of Egypt | 1M+ |
-| [Visit Saudi](https://play.google.com/store/apps/details?id=sa.gov.apps.sauditourism) | The official tourism app of Saudi Arabia | 500K+ |
-| [Naqla](https://play.google.com/store/apps/details?id=org.naqla.nca) | A marketplace for booking trucks | 100K+ |
-| [London Cab Egypt](https://play.google.com/store/apps/details?id=com.sixt.londoncab) | Airport and city rides | 100K+ |
+| [Klivvr](https://play.google.com/store/apps/details?id=com.klivvr.consumer), fintech | Rebuilt the Android app on a modern stack in three months | 1M+ |
+| [Visit Saudi](https://play.google.com/store/apps/details?id=sa.gov.apps.sauditourism), tourism | Features, speed and reliability for Saudi Arabia's official tourism app | 500K+ |
+| [Naqla](https://play.google.com/store/apps/details?id=org.naqla.nca), trucking | Built the client app from scratch and overhauled the driver app | 100K+ |
+| [London Cab Egypt](https://play.google.com/store/apps/details?id=com.sixt.londoncab), rides | Added the payment gateway, plus features and fixes | 100K+ |
 
-Installs are from Google Play, December 2026.
+Now at Areeb Technology, designing the Kotlin code that our Android and iOS apps share. Installs are from Google Play, December 2026.
 
 ## What I do
 
 - **Build apps:** Kotlin, Jetpack Compose, Coroutines and Flow, Swift, SwiftUI
-- **Share code between Android and iOS:** Kotlin Multiplatform, Compose Multiplatform, Ktor
-- **Design the architecture:** Clean Architecture, MVI, apps split into modules
-- **Review and mentor:** engineering standards, code review, documentation
-- **Build with AI:** specification first, and every generated change reviewed before it's merged; Claude Code, GitHub Spec Kit
+- **Share code and design the architecture:** Kotlin Multiplatform, Compose Multiplatform, Ktor, Clean Architecture, MVI
+- **Build with AI:** specification first, every change reviewed before it's merged; Claude Code, GitHub Spec Kit
 - **Shape the product:** what to build and why, quick prototypes, then shipping
-- **Keep apps secure:** audits, secure storage, certificate pinning, OWASP MAS
-- **Automate the work:** Python, CI/CD, GitHub Actions
+- **Review and mentor:** engineering standards, code review, documentation
+- **Secure and automate:** security audits, OWASP MAS, Python, CI/CD, GitHub Actions
 
 ## Open source
 
@@ -43,7 +41,7 @@ A free security scanner for mobile code. It asks what kind of app you're buildin
 uvx masaudit .
 ```
 
-<a href="https://github.com/hossam9k/masaudit"><img src="https://raw.githubusercontent.com/hossam9k/masaudit/main/docs/demo.gif" width="620" alt="masaudit asks what kind of app it is, then shows the top fixes. The same app scanned as a news app has 18 findings marked as not needed."></a>
+<a href="https://github.com/hossam9k/masaudit"><img src="assets/masaudit.png" width="620" alt="A masaudit result for a sample app, scanned as a news app: 8 issues to fix before release, 12 to fix soon, 18 not needed for this kind of app, and the three most critical fixes with their file and line."></a>
 
 ### [Mobile Application Security](https://github.com/hossam9k/mobile-app-security)
 
