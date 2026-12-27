@@ -2,12 +2,12 @@
 <a href="https://hossam9k.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Hossam Atef. Android, iOS, and the code they share. Eleven years of carpooling, education, ride booking, trucking, card payment, fintech and tourism apps, and now leading a team.">
+    <img src="assets/banner-light.svg" width="100%" alt="Hossam Atef. Android, iOS, and the code they share. Eleven years of carpooling, education, ride booking, trucking, card payment, fintech, tourism, investment and loyalty apps.">
   </picture>
 </a>
 </p>
 
-I'm a senior mobile engineer and Android chapter lead in Cairo. I build apps, design how they fit together, and help the engineers around me do their best work. I build with AI too, and I care about the product as much as the code.
+I'm a senior mobile engineer in Cairo. I build apps, design how they fit together, and help the engineers around me do their best work. I build with AI too, and I care about the product as much as the code.
 
 **[See my website](https://hossam9k.github.io)** · [LinkedIn](https://www.linkedin.com/in/hossam9k/) · [Email me](mailto:hossam9k@gmail.com)
 
@@ -27,7 +27,7 @@ Installs are from Google Play, December 2026.
 - **Build apps:** Kotlin, Jetpack Compose, Coroutines and Flow, Swift, SwiftUI
 - **Share code between Android and iOS:** Kotlin Multiplatform, Compose Multiplatform, Ktor
 - **Design the architecture:** Clean Architecture, MVI, apps split into modules
-- **Lead and mentor:** engineering standards, code review, documentation
+- **Review and mentor:** engineering standards, code review, documentation
 - **Build with AI:** specification first, and every generated change reviewed before it's merged; Claude Code, GitHub Spec Kit
 - **Shape the product:** what to build and why, quick prototypes, then shipping
 - **Keep apps secure:** audits, secure storage, certificate pinning, OWASP MAS
