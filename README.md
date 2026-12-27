@@ -7,9 +7,9 @@
 </a>
 </p>
 
-I'm a senior mobile engineer in Cairo. I build apps, design how they fit together, and help the engineers around me do their best work. I build with AI too, and I care about the product as much as the code.
+I'm a senior mobile engineer in Cairo, with 11 years of mobile apps behind me. I build apps, design how they fit together, and help the engineers around me do their best work. I build with AI too, and I care about the product as much as the code.
 
-**[See my website](https://hossam9k.github.io)** · [LinkedIn](https://www.linkedin.com/in/hossam9k/) · [Email me](mailto:hossam9k@gmail.com)
+**[See my website](https://hossam9k.github.io)** · [Download CV](https://hossam9k.github.io/assets/Hossam_Atef_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/hossam9k/) · [Email me](mailto:hossam9k@gmail.com)
 
 ## Apps I've worked on
 
@@ -33,12 +33,6 @@ Installs are from Google Play, December 2026.
 - **Keep apps secure:** audits, secure storage, certificate pinning, OWASP MAS
 - **Automate the work:** Python, CI/CD, GitHub Actions
 
-## Courses and certificates
-
-- [Building with the Claude API](https://academy.claude.com/verify/c1518983050ea904fa17f8d91b3fd900) and [Claude Code 101](https://academy.claude.com/verify/cc3e40d5b28d496cf714cbc5d515d9c8), Anthropic, 2026
-- [A No-Fluff Introduction to Product Management](https://www.udemy.com/certificate/UC-a0ef34f9-94dd-40cb-a182-fea9a5a0dfd3/), Udemy, 2026
-- Building Industry-Level Compose Multiplatform Apps, PL Coding, 2026
-
 ## Open source
 
 ### [masaudit](https://github.com/hossam9k/masaudit)
@@ -54,6 +48,14 @@ uvx masaudit .
 ### [Mobile Application Security](https://github.com/hossam9k/mobile-app-security)
 
 A free study book for engineers: 35 chapters on Android, iOS and Kotlin Multiplatform. It explains why each protection works, and when it isn't worth adding.
+
+## Courses and languages
+
+- [Building with the Claude API](https://academy.claude.com/verify/c1518983050ea904fa17f8d91b3fd900) and [Claude Code 101](https://academy.claude.com/verify/cc3e40d5b28d496cf714cbc5d515d9c8), Anthropic, 2026
+- [A No-Fluff Introduction to Product Management](https://www.udemy.com/certificate/UC-a0ef34f9-94dd-40cb-a182-fea9a5a0dfd3/), Udemy, 2026
+- Building Industry-Level Compose Multiplatform Apps, PL Coding, 2026
+
+Arabic (native), English (professional), Italian (limited working).
 
 ---
 
