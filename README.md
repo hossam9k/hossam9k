@@ -45,7 +45,7 @@ uvx masaudit .
 
 ### [Mobile Application Security](https://github.com/hossam9k/mobile-app-security)
 
-A free study book for engineers: 35 chapters on Android, iOS and Kotlin Multiplatform. It explains why each protection works, and when it isn't worth adding.
+A free study book for engineers: 35 chapters on Android, iOS, Kotlin Multiplatform, React Native, Flutter and point-of-sale apps. It explains why each protection works, and when it isn't worth adding.
 
 ## Courses and languages
 
