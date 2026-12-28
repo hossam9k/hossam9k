@@ -47,6 +47,13 @@ uvx masaudit .
 
 A free study book for engineers: 35 chapters on Android, iOS, Kotlin Multiplatform, React Native, Flutter and point-of-sale apps. It explains why each protection works, and when it isn't worth adding.
 
+<a href="https://github.com/hossam9k/mobile-app-security">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/book-cover-dark.png">
+    <img src="assets/book-cover.png" width="620" alt="Cover of Mobile Application Security, a study book for engineers by Hossam Atef: why each protection works, and when it isn't worth adding. Five layers of a phone app: screens and links, tamper checks, identity, network, and stored data. For Android, iOS, Kotlin Multiplatform, React Native, Flutter and point of sale.">
+  </picture>
+</a>
+
 ## Courses and languages
 
 - [Building with the Claude API](https://academy.claude.com/verify/c1518983050ea904fa17f8d91b3fd900) and [Claude Code 101](https://academy.claude.com/verify/cc3e40d5b28d496cf714cbc5d515d9c8), Anthropic, 2026
