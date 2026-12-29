@@ -41,7 +41,7 @@ A free security scanner for mobile code. It asks what kind of app you're buildin
 uvx masaudit .
 ```
 
-<a href="https://github.com/hossam9k/masaudit"><img src="assets/masaudit.png" width="620" alt="A masaudit result for a sample app, scanned as a news app: 8 issues to fix before release, 12 to fix soon, 18 not needed for this kind of app, and the three most critical fixes with their file and line."></a>
+<a href="https://github.com/hossam9k/masaudit"><img src="assets/masaudit.png" width="620" alt="A masaudit result for a sample app, scanned as a news app: 7 issues to fix before release, 13 to fix soon, 18 not needed for this kind of app, and the three most critical fixes with their file and line."></a>
 
 ### [Mobile Application Security](https://github.com/hossam9k/mobile-app-security)
 
